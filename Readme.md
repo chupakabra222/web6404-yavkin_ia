@@ -39,4 +39,4 @@
 npm install
 npm start
 ```
-Команда запускает mock API по адресу `[http://127.0.0.1:8000](http://127.0.0.1:8000)` (`GET /galaxies`, `POST /expeditions`). Сам сайт открывается через `lab5/index.html`.
+Команда запускает mock API по адресу `(http://127.0.0.1:8000)` (`GET /galaxies`, `POST /expeditions`). Сам сайт открывается через `lab5/index.html`.
